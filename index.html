@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sandlers Real Estate - Find Your Dream Home</title>
+    <meta
+      name="description"
+      content="Premium real estate services. Find, sell, or to know about us for your perfect property with Sandlers Real Estate."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0"
+    />
+
+    <!-- Update CSS path to be absolute -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="container">
+        <!-- Update the logo link -->
+        <a href="index.html" class="logo">
+          <div class="logo-text">SANDLERS</div>
+          <div class="logo-subtext">Homes</div>
+        </a>
+
+        <!-- Navbar -->
+        <nav class="navbar" id="navbar">
+          <ul class="navbar-list">
+            <li><a href="index.html" class="navbar-link active">Home</a></li>
+            <li><a href="contacts.html" class="navbar-link">Contacts</a></li>
+            <li><a href="sell.html" class="navbar-link">Sell</a></li>
+            <li><a href="about.html" class="navbar-link">About</a></li>
+          </ul>
+          
+        </nav>
+
+        <button class="nav-toggle-btn" id="navToggler">
+          <span class="material-symbols-rounded open">menu</span>
+          <span class="material-symbols-rounded close">close</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <div class="hero-subtitle">SANDLERS - THE RIDGE REALTY GROUP</div>
+            <h1>Find a place where you can be yourself.</h1>
+            <p>Discover your perfect home with our premium real estate services. We help you find, buy, or sell properties with expert guidance every step of the way.</p>
+
+            <!-- Login/Get Started Section -->
+            <div class="search-box">
+              <div class="auth-section">
+                <h3 style="font-size: 2.4rem; margin-bottom: 2rem; color: var(--neutral-10); text-align: center;">Get Started Today</h3>
+                <div class="auth-buttons" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                  <a href="#" class="btn" style="background: transparent; border: 2px solid var(--primary-100); color: var(--primary-100); text-align: center;">
+                    <span class="material-symbols-rounded" style="font-size: 2rem;">login</span>
+                    Login
+                  </a>
+                  <a href="#" class="btn btn-fill" style="text-align: center;">
+                    <span class="material-symbols-rounded" style="font-size: 2rem;">rocket_launch</span>
+                    Get Started
+                  </a>
+                </div>
+                <div class="auth-features" style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--neutral-95);">
+                  <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; text-align: center;">
+                    <div class="feature-item" style="font-size: 1.2rem; color: var(--neutral-60);">
+                      <span class="material-symbols-rounded" style="color: var(--primary-100); font-size: 2rem;">verified</span>
+                      <div>Verified Properties</div>
+                    </div>
+                    <div class="feature-item" style="font-size: 1.2rem; color: var(--neutral-60);">
+                      <span class="material-symbols-rounded" style="color: var(--primary-100); font-size: 2rem;">support_agent</span>
+                      <div>Expert Support</div>
+                    </div>
+                    <div class="feature-item" style="font-size: 1.2rem; color: var(--neutral-60);">
+                      <span class="material-symbols-rounded" style="color: var(--primary-100); font-size: 2rem;">security</span>
+                      <div>Secure Process</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <!-- Update Hero Image -->
+            <img src="assets/images/hero/hero-house.jpg" alt="Modern House" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Property -->
+    <section class="property" id="property">
+      <div class="container">
+        <div class="section-header">
+          <h2>Best home in your city</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur. In quisque scelerisque eget
+          </p>
+        </div>
+
+        <div class="property-grid">
+          <!-- 🏠 PROPERTY CARD 1 -->
+          <div class="property-card">
+            <div class="property-image">
+              <img src="assets/images/property/house-1.jpg" alt="Property 1" />
+            </div>
+          </div>
+
+          <!-- 🏠 PROPERTY CARD 2 -->
+          <div class="property-card">
+            <div class="property-image">
+              <img src="assets/images/property/house-2.jpg" alt="Property 2" />
+            </div>
+          </div>
+
+          <!-- 🏠 PROPERTY CARD 3 -->
+          <div class="property-card">
+            <div class="property-image">
+              <img src="assets/images/property/house-3.jpg" alt="Property 3" />
+            </div>
+          </div>
+
+          <div class="property-card"></div>
+
+          <div class="property-card"></div>
+
+          <div class="property-card"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature -->
+    <section class="feature" id="feature">
+      <div class="container">
+        <div class="feature-content">
+          <div class="feature-image">
+            <img src="assets/images/features/feature-1.jpg" alt="Feature 1" />
+          </div>
+          <div class="feature-text">
+            <h3>Find Your Perfect Home</h3>
+            <p>
+              Discover a wide range of properties tailored to your needs. From
+              cozy apartments to luxurious houses, we help you find the perfect
+              place to call home.
+            </p>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <span class="material-symbols-rounded feature-icon"
+                  >check_circle</span
+                >
+                Professional real estate agents
+              </li>
+              <li class="feature-item">
+                <span class="material-symbols-rounded feature-icon"
+                  >check_circle</span
+                >
+                Verified properties
+              </li>
+              <li class="feature-item">
+                <span class="material-symbols-rounded feature-icon"
+                  >check_circle</span
+                >
+                Personalized service
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="feature-content reverse">
+          <div class="feature-image">
+            <img src="assets/images/features/feature-2.jpg" alt="Feature 2" />
+          </div>
+          <div class="feature-text">
+            <h3>Expert Real Estate Guidance</h3>
+            <p>
+              Our experienced team provides comprehensive support throughout
+              your real estate journey. We ensure a smooth and successful
+              property transaction.
+            </p>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <span class="material-symbols-rounded feature-icon"
+                  >check_circle</span
+                >
+                Market analysis & valuation
+              </li>
+              <li class="feature-item">
+                <span class="material-symbols-rounded feature-icon"
+                  >check_circle</span
+                >
+                Property negotiations
+              </li>
+              <li class="feature-item">
+                <span class="material-symbols-rounded feature-icon"
+                  >check_circle</span
+                >
+                Legal documentation support
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story -->
+    <section class="story" id="story">
+      <div class="container">
+        <div class="story-header">
+          <h2>Our Customers</h2>
+          <p>We Help 1000+ Family Find Their True Home</p>
+        </div>
+
+        <div class="story-stats">
+          <div class="stat-item"></div>
+          <div class="stat-item"></div>
+          <div class="stat-item"></div>
+        </div>
+
+        <div class="testimonial-grid">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img
+                src="assets/images/testimonials/customer-1.jpg"
+                alt="Customer 1"
+                class="testimonial-avatar"
+              />
+              <div class="testimonial-info">
+                <h4 class="testimonial-name">John Smith</h4>
+                <div class="testimonial-rating">
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                </div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "Found our dream home thanks to Sandlers. Their team was
+              incredibly helpful throughout the entire process."
+            </p>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img
+                src="assets/images/testimonials/customer-2.jpg"
+                alt="Customer 2"
+                class="testimonial-avatar"
+              />
+              <div class="testimonial-info">
+                <h4 class="testimonial-name">Emily Davis</h4>
+                <div class="testimonial-rating">
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                </div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "Professional service and great attention to detail. Made selling
+              our house a breeze!"
+            </p>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img
+                src="assets/images/testimonials/customer-3.jpg"
+                alt="Customer 3"
+                class="testimonial-avatar"
+              />
+              <div class="testimonial-info">
+                <h4 class="testimonial-name">Michael Brown</h4>
+                <div class="testimonial-rating">
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star_half</span>
+                </div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "Excellent market knowledge and very responsive team. Would highly
+              recommend!"
+            </p>
+          </div>
+
+          <!-- Testimonial 4 -->
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img
+                src="assets/images/testimonials/customer-4.jpg"
+                alt="Customer 4"
+                class="testimonial-avatar"
+              />
+              <div class="testimonial-info">
+                <h4 class="testimonial-name">Sarah Wilson</h4>
+                <div class="testimonial-rating">
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                </div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "The team went above and beyond to help us find our perfect home.
+              Outstanding service!"
+            </p>
+          </div>
+
+          <!-- Testimonial 5 -->
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img
+                src="assets/images/testimonials/customer-5.jpg"
+                alt="Customer 5"
+                class="testimonial-avatar"
+              />
+              <div class="testimonial-info">
+                <h4 class="testimonial-name">David Lee</h4>
+                <div class="testimonial-rating">
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                </div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "Very professional and knowledgeable team. Made the buying process
+              smooth and stress-free."
+            </p>
+          </div>
+
+          <!-- Testimonial 6 -->
+          <div class="testimonial-card">
+            <div class="testimonial-header">
+              <img
+                src="assets/images/testimonials/customer-6.jpg"
+                alt="Customer 6"
+                class="testimonial-avatar"
+              />
+              <div class="testimonial-info">
+                <h4 class="testimonial-name">Lisa Anderson</h4>
+                <div class="testimonial-rating">
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                  <span class="material-symbols-rounded">star</span>
+                </div>
+              </div>
+            </div>
+            <p class="testimonial-text">
+              "Exceptional service from start to finish. They truly understand
+              their clients' needs."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+      <div class="container">
+        <div class="footer-content">
+          <!-- Contact Gallery Section -->
+          <div class="contact-gallery">
+            <h3 class="contact-title">OUR TEAM</h3>
+            <div class="contact-grid">
+              <!-- Team Member 1 -->
+              <div class="contact-card">
+                <div class="contact-image">
+                  <div class="image-circle">
+                    <img
+                      src="assets/images/team/agent-1.jpg"
+                      alt="Real Estate Agent"
+                    />
+                  </div>
+                </div>
+                <div class="contact-info">
+                  <h4 class="contact-name">Sara Johnson</h4>
+                  <p class="contact-position">SENIOR REAL ESTATE AGENT</p>
+                  <div class="contact-details">
+                    <p class="phone">(555) 123-4567</p>
+                    <p class="email">sarah.j@sandlers.com</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Team Member 2 -->
+              <div class="contact-card">
+                <div class="contact-image">
+                  <div class="image-circle">
+                    <img
+                      src="assets/images/team/agent-2.jpg"
+                      alt="Real Estate Agent"
+                    />
+                  </div>
+                </div>
+                <div class="contact-info">
+                  <h4 class="contact-name">Marci J Metzger</h4>
+                  <p class="contact-position">PROPERTY CONSULTANT</p>
+                  <div class="contact-details">
+                    <p class="phone">(555) 987-6543</p>
+                    <p class="email">Marci.Metzger@RealEstate.com</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ...existing footer content... -->
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Sandlers Real Estate. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
